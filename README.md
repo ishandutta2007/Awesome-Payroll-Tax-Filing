@@ -63,7 +63,7 @@ The **global payroll & HR software market** was valued at **~$32–35 billion in
 ## Open-Source GitHub Projects 💻
 
 
-| Project | Stars | Description | License | Best For |
+| Project | GitHub_Stars | Description | License | Best For |
 |---------|-------|-------------|---------|----------|
 | **[JantaHR](https://github.com/devag7/jantahr)** | [![GitHub Repo stars](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers) | Open-source HR and payroll for **India** (AGPL-3.0) for companies of ~10–200 people. Calculates **PF, ESI, TDS, professional tax, LWF, and labour-code wages**; prepares **EPF ECR, ESI contribution file, bank advice, and quarterly TDS extract**; tracks every statutory due date with challan numbers. **DPDP Act 2023** consent ledger and field-level encryption for PAN/Aadhaar/bank numbers. Self-host on Supabase or use cloud. | AGPL-3.0 | Indian SMBs wanting a complete self-hosted payroll platform with statutory filing artifacts |
 | **[Frappe India Payroll](https://github.com/frappe/india-payroll)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/india-payroll?style=social&color=white)](https://github.com/frappe/india-payroll/stargazers) | Open-source Frappe HR extension (GPL-3.0) for **Indian statutory payroll**. Calculates **EPF** (with ECR export), **ESI**, **Professional Tax** (state-wise slabs including Maharashtra's February charge and women exemption thresholds), **LWF**, and **TDS** (new and old regimes, Form 24Q e-filing via Sandbox API, Form 16). Includes a **Tax Regime Selector** comparing old vs. new side by side. | GPL-3.0 | Indian businesses on Frappe HR wanting statutory compliance as a free extension |
@@ -74,7 +74,7 @@ The **global payroll & HR software market** was valued at **~$32–35 billion in
 | **[Payroll-Calculator](https://github.com/justinsa/payroll-calculator)** | [![GitHub Repo stars](https://img.shields.io/github/stars/justinsa/payroll-calculator?style=social&color=white)](https://github.com/justinsa/payroll-calculator/stargazers) | JavaScript/TypeScript payroll calculator for US federal and state taxes. Includes 2024/2025 tax brackets, standard deductions, and exemption calculations. Modular design for easy integration. | MIT | JavaScript/TypeScript developers needing US payroll math |
 | **[HR-Payroll-System](https://github.com/opensource-hr/hr-payroll)** | [![GitHub Repo stars](https://img.shields.io/github/stars/opensource-hr/hr-payroll?style=social&color=white)](https://github.com/opensource-hr/hr-payroll/stargazers) | Full HR and payroll system (PHP/Laravel) with multi-country support. Includes leave management, expense tracking, and statutory compliance modules for India, Philippines, and Indonesia. | AGPL-3.0 | Organizations needing a self-hosted HRIS with payroll |
 
-*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.*
 
 ### Additional Strong Open-Source Options
 
