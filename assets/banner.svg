@@ -180,13 +180,11 @@
     </circle>
     <circle cx="605" cy="234" r="4" fill="#a855f7" opacity="0.8">
       <animate attributeName="r" values="3;5;3" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" begin="0.5s" attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" begin="0.5s" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
     </circle>
     <circle cx="925" cy="234" r="4" fill="#f472b6" opacity="0.8">
       <animate attributeName="r" values="3;5;3" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" begin="1s" attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" begin="1s" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
     </circle>
   </g>
   
